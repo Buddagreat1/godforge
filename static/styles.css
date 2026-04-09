@@ -1,0 +1,59 @@
+/* Reset */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+.main-header {
+    height: 1in;
+    background-color: #222;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ✅ Horizontal Navbar */
+.navbar {
+    background-color: #444;
+    display: flex;
+    justify-content: center; /* centers the whole nav */
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;          /* THIS makes it horizontal */
+    gap: 30px;              /* space between items */
+    padding: 0;
+    margin: 0;
+}
+
+.navbar li {
+    padding: 14px 0;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+main {
+    display: flex;
+    justify-content: center;  /* horizontal center */
+    align-items: center;      /* vertical center */
+    height: calc(100vh - 1in - 50px); /* adjust for header + nav */
+    text-align: center;
+}
+
+.content-box {
+    position: relative;
+
+    /* 🔥 YOU CONTROL THESE */
+    top: 0px;     /* move down */
+    left: 0px;    /* move right */
+
+    /* optional styling */
+    padding: 20px;
+}
